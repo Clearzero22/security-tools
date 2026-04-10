@@ -1,0 +1,17 @@
+{
+  "name": "security-tools",
+  "version": "1.0.0",
+  "description": "Network security tools collection",
+  "type": "module",
+  "scripts": {
+    "scan": "bun run port-scanner.ts",
+    "headers": "bun run http-header-analyzer.ts",
+    "dirscan": "bun run dir-scanner.ts",
+    "sqli": "bun run sql-injection-tester.ts",
+    "demo": "bun run demo.ts",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
